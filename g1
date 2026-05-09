@@ -1,0 +1,4 @@
+hello now we have learn 3 commond to repush a local file to git hub
+1- git remote add origin link
+2- git branch -M main ()[Dmain is new branch name)
+3-git push -u origin main ()[Dhere u will puch all the file from brach)
